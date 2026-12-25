@@ -1,0 +1,17 @@
+{
+  "appName": "引力魔方-审片工具",
+  "version": "2.0.0",
+  "minBaseVersion": "2.0.0",
+  "releaseDate": "2026-12-26",
+  "updateType": "patch",
+  "tagName": "v2.0.0",
+  "htmlUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/tag/v2.0.0",
+  "notes": "v2.0.0 基线版本：内置双模式热更新引擎、代码结构精简优化",
+  "patch": {
+    "assetName": "moguang-review-patch-v2.0.0.zip",
+    "assetSize": 337504,
+    "sha256": "f4597e40d967fa4c261e1caf81222fbf4f47adef187a27bf311eee220378fd5e",
+    "downloadUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.0.0/moguang-review-patch-v2.0.0.zip",
+    "fallbackUrl": "https://ghfast.top/https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.0.0/moguang-review-patch-v2.0.0.zip"
+  }
+}
