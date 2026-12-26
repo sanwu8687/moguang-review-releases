@@ -1,17 +1,17 @@
 {
   "appName": "引力魔方-审片工具",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "minBaseVersion": "2.0.0",
   "releaseDate": "2026-12-26",
   "updateType": "patch",
-  "tagName": "v2.0.0",
-  "htmlUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/tag/v2.0.0",
-  "notes": "v2.0.0 基线版本：内置双模式热更新引擎、代码结构精简优化",
+  "tagName": "v2.1.0",
+  "htmlUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/tag/v2.1.0",
+  "notes": "v2.1.0 重磅更新：1) 新增后台任务中心与右上角菜单栏实时状态胶囊，支持硬件感知多池调度与逐项排错重试；2) 全新等距棱镜品牌 Logo 与 Cinema Slate 深空影院一体化暗色界面升级；3) 修复打包版设置与 15 个动态工具点击无响应问题；4) 更新检查重构为 CDN + 镜像并发竞速，检查耗时降至约 1 秒。",
   "patch": {
-    "assetName": "moguang-review-patch-v2.0.0.zip",
-    "assetSize": 337504,
-    "sha256": "f4597e40d967fa4c261e1caf81222fbf4f47adef187a27bf311eee220378fd5e",
-    "downloadUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.0.0/moguang-review-patch-v2.0.0.zip",
-    "fallbackUrl": "https://ghfast.top/https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.0.0/moguang-review-patch-v2.0.0.zip"
+    "assetName": "moguang-review-patch-v2.1.0.zip",
+    "assetSize": 373836,
+    "sha256": "d4957a7b589c598a9ef0ab1ca93b343b0c045f36a029d7a762364d056bf0bb0e",
+    "downloadUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.0/moguang-review-patch-v2.1.0.zip",
+    "fallbackUrl": "https://gh-proxy.com/https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.0/moguang-review-patch-v2.1.0.zip"
   }
 }
