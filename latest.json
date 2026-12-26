@@ -1,17 +1,17 @@
 {
   "appName": "引力魔方-审片工具",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "minBaseVersion": "2.0.0",
   "releaseDate": "2026-12-26",
   "updateType": "patch",
-  "tagName": "v2.1.1",
-  "htmlUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/tag/v2.1.1",
-  "notes": "v2.1.1 图标与快捷方式热修复：1) 热更新包同步内置全新等距棱镜品牌 Logo（ICO/PNG）；2) 设置独立 Windows AppUserModelID 并通过 Win32 原生接口刷新任务栏与标题栏图标；3) 启动时自动同步桌面/开始菜单/任务栏快捷方式图标并刷新 Windows 图标缓存；4) 优化更新检查源，剔除 12 小时慢刷新 CDN 并优先采纳最新版本清单。",
+  "tagName": "v2.1.2",
+  "htmlUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/tag/v2.1.2",
+  "notes": "v2.1.2 图标与快捷方式热修复：1) 热更新包同步内置全新等距棱镜品牌 Logo（ICO/PNG）；2) 设置独立 Windows AppUserModelID 并通过 Win32 原生接口刷新任务栏与标题栏图标；3) 启动时自动同步桌面/开始菜单/任务栏快捷方式图标并刷新 Windows 图标缓存；4) 优化更新检查源，剔除 12 小时慢刷新 CDN 并优先采纳最新版本清单。",
   "patch": {
-    "assetName": "moguang-review-patch-v2.1.1.zip",
+    "assetName": "moguang-review-patch-v2.1.2.zip",
     "assetSize": 877372,
-    "sha256": "e927af177de1d19a3340284dfc58d2a3a0ce5c7d1e1fd0f1d7f0958df9b00a47",
-    "downloadUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.1/moguang-review-patch-v2.1.1.zip",
-    "fallbackUrl": "https://gh-proxy.com/https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.1/moguang-review-patch-v2.1.1.zip"
+    "sha256": "02b501b9ab837f36bcf5885e8577e64ff4309d54c44467d9c4b038e2ef9888fa",
+    "downloadUrl": "https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.2/moguang-review-patch-v2.1.2.zip",
+    "fallbackUrl": "https://gh-proxy.com/https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.2/moguang-review-patch-v2.1.2.zip"
   }
 }
