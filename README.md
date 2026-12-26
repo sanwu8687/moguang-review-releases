@@ -8,10 +8,10 @@
 
 ## 轻量热补丁（v2.1.1）
 
-- 补丁直链：[moguang-review-patch-v2.1.1.zip](https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.1/moguang-review-patch-v2.1.1.zip)（856.5 KB）
+- 补丁直链：[moguang-review-patch-v2.1.1.zip](https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.1/moguang-review-patch-v2.1.1.zip)（856.8 KB）
 - 国内加速：[国内镜像加速](https://gh-proxy.com/https://github.com/sanwu8687/moguang-review-releases/releases/download/v2.1.1/moguang-review-patch-v2.1.1.zip)
-- SHA256：`ac12956a331d2ae2285635311db8b9beeaaba9cdf2545fbfbf7cf234e3ccde2c`
+- SHA256：`e927af177de1d19a3340284dfc58d2a3a0ce5c7d1e1fd0f1d7f0958df9b00a47`
 
 ### 更新说明
 
-v2.1.1 图标与快捷方式热修复：1) 热更新包同步内置全新等距棱镜品牌 Logo（ICO/PNG）；2) 设置独立 Windows AppUserModelID 并通过 Win32 原生接口刷新任务栏与标题栏图标；3) 启动时自动同步桌面/开始菜单/任务栏快捷方式图标并刷新 Windows 图标缓存，无需重装完整包。
+v2.1.1 图标与快捷方式热修复：1) 热更新包同步内置全新等距棱镜品牌 Logo（ICO/PNG）；2) 设置独立 Windows AppUserModelID 并通过 Win32 原生接口刷新任务栏与标题栏图标；3) 启动时自动同步桌面/开始菜单/任务栏快捷方式图标并刷新 Windows 图标缓存；4) 优化更新检查源，剔除 12 小时慢刷新 CDN 并优先采纳最新版本清单。
